@@ -24,4 +24,6 @@ NOTE: minor changes will be necessary for each workspace
 
 * RUN ANALYSIS
 
+* Share the workspace with others. For this project, Adam, Tom, Eddie, Jason
+
 * Wash, rinse, repeat.
