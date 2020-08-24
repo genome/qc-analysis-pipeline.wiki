@@ -24,6 +24,6 @@ NOTE: minor changes will be necessary for each workspace
 
 * RUN ANALYSIS
 
-* Share the workspace with others. For this project, Adam, Tom, Eddie, Jason
+* Share the workspace with others. For this project use the `MGI-CCDG-QC` group. If additional folks need access to these workspaces, we should add them to this group.
 
 * Wash, rinse, repeat.
