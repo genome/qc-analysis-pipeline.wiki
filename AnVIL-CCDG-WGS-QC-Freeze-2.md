@@ -26,4 +26,4 @@ NOTE: minor changes will be necessary for each workspace
 
 * Share the workspace with others. For this project use the `MGI-CCDG-QC` group. If additional folks need access to these workspaces, we should add them to this group.
 
-* Wash, rinse, repeat.
+* Lather, rinse, repeat.
