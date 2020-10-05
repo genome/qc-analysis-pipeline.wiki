@@ -1,10 +1,10 @@
 * Claim a Workspace (please use Excel Online to make Edits): https://wustl.box.com/s/anx2yxg5goluu463sweftvhnlb6ij3vb
 
-* Clone CCDG WGS Workspace using a new name, ex. append `_QC`
+* Find and clone the CCDG Workspace via [anvil.terra.bio](https://anvil.terra.bio/#workspaces) using a new name for the clone, ex. append `_QC`
 
-* Use mgi-hall-ccdg-terra-qc2 billing project
+* Use the `mgi-hall-ccdg-terra-qc2` billing project to ensure funding is correctly assigned to CCDG.
 
-* Navigate to Data, Add Reference Data, hg38
+* Navigate to Data, Add Reference Data, then add `hg38` reference data to be included in the cloned workspace.
 
 * Navigate to Workflows, Find a Workflow, Find Additional Workflows, Dockstore: https://dockstore.org/workflows/github.com/genome/qc-analysis-pipeline:no_validatesamfile?tab=versions
 
